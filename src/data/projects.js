@@ -283,7 +283,10 @@ export const projects = [
       'Google and GitHub login, with two-factor authentication',
       'Data export and privacy settings',
     ],
-    image: null,
+    image: {
+      src: 'images/ndl-dashboard.webp',
+      alt: 'Wellness dashboard with BMI, wellness score, goals and a weight trend chart',
+    },
 
     motivation:
       'Health apps collect many numbers but do not always explain them. This project shows what the numbers mean for each person while keeping sensitive data private.',
@@ -307,7 +310,13 @@ export const projects = [
       'Privacy is easier to protect when it is part of the architecture from the start',
       'AI features need a safe fallback when the service fails',
     ],
-    gallery: [],
+    gallery: [
+      {
+        src: 'images/ndl-dashboard.webp',
+        alt: 'Wellness dashboard with BMI, wellness score, goals and a weight trend chart',
+        caption: 'Dashboard with BMI, wellness score, goals and weight trend (test data)',
+      },
+    ],
     repository: null,
   },
   {
@@ -330,7 +339,10 @@ export const projects = [
       'Nutrition charts and progress tracking',
       'Plan history with restore',
     ],
-    image: null,
+    image: {
+      src: 'images/cc-recipes.webp',
+      alt: 'Recipe page with a search bar, diet filters and recipe cards',
+    },
 
     motivation:
       "This is the second part of the wellness platform that began with Numbers Don't Lie. It uses the existing health profile, so people do not have to enter their details twice.",
@@ -353,7 +365,18 @@ export const projects = [
       'Several small, checked AI steps are more reliable than one large prompt',
       'Code should do the calculations, and AI should help with planning and language',
     ],
-    gallery: [],
+    gallery: [
+      {
+        src: 'images/cc-recipes.webp',
+        alt: 'Recipe page with a search bar, diet filters and recipe cards',
+        caption: 'Recipe search with filters for diet, calories and time',
+      },
+      {
+        src: 'images/cc-recipe.webp',
+        alt: 'Recipe for scrambled eggs with a nutrition chart, adjustable servings, ingredients and steps',
+        caption: 'Recipe page with nutrition per serving and adjustable servings',
+      },
+    ],
     repository: null,
   },
   {
@@ -375,7 +398,10 @@ export const projects = [
       'Incident status management',
       'Notifications for urgent incidents',
     ],
-    image: null,
+    image: {
+      src: 'images/railcall-dashboard.webp',
+      alt: 'Manager dashboard with a red urgent alert above a table of incident reports',
+    },
 
     motivation: null,
     objectives: null,
@@ -383,7 +409,18 @@ export const projects = [
     process: null,
     results: null,
     lessons: null,
-    gallery: [],
+    gallery: [
+      {
+        src: 'images/railcall-dashboard.webp',
+        alt: 'Manager dashboard with a red urgent alert above a table of incident reports',
+        caption: 'Manager dashboard with a live alert for an urgent incident (sample data)',
+      },
+      {
+        src: 'images/railcall-report.webp',
+        alt: 'Incident report form with train number, location, category, priority and description',
+        caption: 'Incident report form for railway staff',
+      },
+    ],
     repository: null,
   },
   {
@@ -405,7 +442,10 @@ export const projects = [
       'Public leaderboard, next race and countdown screens',
       'Different user roles',
     ],
-    image: null,
+    image: {
+      src: 'images/racetrack-leaderboard.webp',
+      alt: 'Public leaderboard listing drivers with their laps and fastest times',
+    },
 
     motivation:
       'During a race, staff and spectators need different information at the same moment. Each group has its own screen, and all screens follow the same live race.',
@@ -418,7 +458,23 @@ export const projects = [
     ],
     results: null,
     lessons: null,
-    gallery: [],
+    gallery: [
+      {
+        src: 'images/racetrack-leaderboard.webp',
+        alt: 'Public leaderboard listing drivers with their laps and fastest times',
+        caption: 'Public leaderboard during a race (sample data)',
+      },
+      {
+        src: 'images/racetrack-control.webp',
+        alt: 'Race control screen with the next race and safety mode buttons',
+        caption: 'Race control screen for the safety official',
+      },
+      {
+        src: 'images/racetrack-front-desk.webp',
+        alt: 'Front desk screen with a race session and its drivers',
+        caption: 'Front desk, where drivers are assigned to cars',
+      },
+    ],
     repository: null,
   },
   {
